@@ -1,0 +1,15 @@
+Crea un archivo index.html completo y funcional con las siguientes especificaciones tecnicas:
+
+1. ESTRUCTURA: Documento HTML5 valido con DOCTYPE, lang=es, meta charset UTF-8, meta viewport para responsive, title descriptivo.
+
+2. ESTILOS: CSS interno en tag <style> dentro del <head>. Usar CSS variables para colores. Tipografia distintiva desde Google Fonts (NO usar Arial, Roboto ni Inter). Fondo con gradiente o textura sutil. Paleta de colores cohesiva con 1 color dominante y 1 acento.
+
+3. LAYOUT: Header con titulo y navegacion simple, seccion hero con headline y subtitulo, seccion de contenido con al menos 3 cards o bloques de informacion, footer con texto de copyright. Layout responsive usando CSS Grid o Flexbox.
+
+4. INTERACTIVIDAD: JavaScript vanilla inline (tag <script> al final del body). Al menos: efecto hover en botones y cards con transicion CSS, animacion de entrada suave al cargar la pagina (opacity + translateY), un boton que haga algo visible al hacer click (cambiar texto, color, mostrar mensaje, etc.).
+
+5. CALIDAD: Sin dependencias externas excepto Google Fonts. Todo en un solo archivo index.html. Codigo limpio con comentarios. Valido y accesible (alt en imagenes si las hay, labels en forms si los hay).
+
+6. ESTETICA: Disenio memorable, NO generico. Evitar purple-gradients sobre blanco. Elegir una direccion estetica clara (minimalista, editorial, retro, etc.) y ejecutarla con precision.
+
+Entregable: un unico archivo index.html listo para abrir en el navegador.
